@@ -58,7 +58,8 @@ Predicted Label: Virginica
 License
 ## License
 This project is licensed under the [MIT License](LICENSE).
+##Author
+Developed by [jasonjks](https://github.com/jasonjks).
 
 ---
-##Author
-Developed by [jasonjks](https://github.com/jasonjks)
+
